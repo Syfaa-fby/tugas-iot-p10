@@ -1,0 +1,1584 @@
+[
+    {
+        "id": "b17dbb6fdd4b243a",
+        "type": "tab",
+        "label": "flow 1",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "533fc96958c49c6b",
+        "type": "tab",
+        "label": "REST API IoT",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "c3ef7339dbe372e9",
+        "type": "tab",
+        "label": "flow-pertemuan10.json",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "tab_iot",
+        "type": "tab",
+        "label": "Pertemuan 10 - Kontrol LED",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "0723a4c568899426",
+        "type": "tab",
+        "label": "tugas pertemuan 10",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "tugas241_tab",
+        "type": "tab",
+        "label": "Tugas Individu IoT",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "mqtt_broker_config",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "node-red-backend",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "8eddcfd325da3615",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "f64a7edba50c31d9",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "6ac0296e91d2e556",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "11849ba712768263",
+        "type": "sqlitedb",
+        "db": "iot.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "800cefa43b8e3ac2",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "1de89a7788dce72d",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "cfc6451654c70f16",
+        "type": "sqlitedb",
+        "db": "D:\\Kuliah\\SEMESTER 5\\IOT\\node-red-static\\iot.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "4943f8ef1f6ef9a6",
+        "type": "websocket-listener",
+        "path": "/ws/sensor",
+        "wholemsg": "false"
+    },
+    {
+        "id": "f154fad4688d8e9e",
+        "type": "sqlitedb",
+        "db": "C:\\node-red-static\\iot.db",
+        "mode": "RWC"
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Lokal",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "NodeRED-Dashboard",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "tab_dashboard",
+        "type": "ui_tab",
+        "z": "tab_iot",
+        "name": "IoT Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "grp_monitoring",
+        "type": "ui_group",
+        "z": "tab_iot",
+        "name": "Monitoring",
+        "tab": "tab_dashboard",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "grp_kontrol",
+        "type": "ui_group",
+        "z": "tab_iot",
+        "name": "Kontrol",
+        "tab": "tab_dashboard",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "3813506083bb8f46",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "22bb0b828e3a9e7d",
+        "type": "ui_group",
+        "z": "0723a4c568899426",
+        "name": "Kontrol",
+        "tab": "c23197e233039d1d",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "c23197e233039d1d",
+        "type": "ui_tab",
+        "z": "0723a4c568899426",
+        "name": "IoT Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9586c8141fd14eca",
+        "type": "ui_group",
+        "z": "0723a4c568899426",
+        "name": "Kontrol",
+        "tab": "d547358bb272ae99",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "d547358bb272ae99",
+        "type": "ui_tab",
+        "z": "0723a4c568899426",
+        "name": "IoT Dashboard",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "tugas241_broker",
+        "type": "mqtt-broker",
+        "name": "Mosquitto Lokal",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "NodeRED-Tugas-2410010312",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "tugas241_dashboard",
+        "type": "ui_tab",
+        "z": "tugas241_tab",
+        "name": "Dashboard IoT",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "tugas241_monitoring",
+        "type": "ui_group",
+        "z": "tugas241_tab",
+        "name": "Monitoring",
+        "tab": "tugas241_dashboard",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "tugas241_kontrol",
+        "type": "ui_group",
+        "z": "tugas241_tab",
+        "name": "Kontrol",
+        "tab": "tugas241_dashboard",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "15dad517c0f4e9f4",
+        "type": "mqtt in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Subscribe Sensor",
+        "topic": "iot/sensor",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_config",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 490,
+        "y": 100,
+        "wires": [
+            [
+                "38cb8a9fc9c0befb"
+            ]
+        ]
+    },
+    {
+        "id": "38cb8a9fc9c0befb",
+        "type": "function",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Simpan Data Sensor",
+        "func": "var data = msg.payload;\ndata.received = new Date().toISOString();\nflow.set('lastSensor', data);\n\nvar history = flow.get('history') || [];\nhistory.push(data);\nif (history.length > 50) history.shift();\nflow.set('history', history);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 100,
+        "wires": [
+            [
+                "280bf170f42ab07f"
+            ]
+        ]
+    },
+    {
+        "id": "280bf170f42ab07f",
+        "type": "debug",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Log Sensor",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1000,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "2c610badf79b4d3f",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "GET /api/suhu",
+        "url": "/api/suhu",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 490,
+        "y": 200,
+        "wires": [
+            [
+                "789188da9b8229a8"
+            ]
+        ]
+    },
+    {
+        "id": "789188da9b8229a8",
+        "type": "function",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Build Response Suhu",
+        "func": "var data = flow.get('lastSensor') || {suhu: null, kelembaban: null, timestamp: null};\nmsg.payload = {\n    status: 'success',\n    data: data,\n    server_time: new Date().toISOString()\n};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 200,
+        "wires": [
+            [
+                "9af140b7fab1756c"
+            ]
+        ]
+    },
+    {
+        "id": "9af140b7fab1756c",
+        "type": "http response",
+        "z": "b17dbb6fdd4b243a",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 960,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "57be13ed5f50a99e",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "GET /api/history",
+        "url": "/api/history",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 500,
+        "y": 280,
+        "wires": [
+            [
+                "fce55c06a7ad3d6d"
+            ]
+        ]
+    },
+    {
+        "id": "fce55c06a7ad3d6d",
+        "type": "function",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Build Response History",
+        "func": "var history = flow.get('history') || [];\nmsg.payload = {\n    status: 'success',\n    count: history.length,\n    data: history\n};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 280,
+        "wires": [
+            [
+                "a1c0c635114b3454"
+            ]
+        ]
+    },
+    {
+        "id": "a1c0c635114b3454",
+        "type": "http response",
+        "z": "b17dbb6fdd4b243a",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 960,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "5cb27a287ddf6606",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "POST /api/kontrol",
+        "url": "/api/kontrol",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 500,
+        "y": 360,
+        "wires": [
+            [
+                "992ee0f80de557f8"
+            ]
+        ]
+    },
+    {
+        "id": "992ee0f80de557f8",
+        "type": "function",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Validasi & Publish",
+        "func": "var body = msg.payload;\nif (!body || !body.device || !body.action) {\n    msg.statusCode = 400;\n    msg.payload = {status: 'error', message: 'device dan action wajib diisi'};\n    msg.headers = {'Access-Control-Allow-Origin': '*'};\n    return [msg, null];\n}\n\nvar mqttMsg = {payload: body, topic: 'iot/kontrol'};\nnode.send([null, mqttMsg]);\n\nmsg.statusCode = 200;\nmsg.payload = {\n    status: 'success',\n    message: 'Perintah terkirim',\n    sent: body\n};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn [msg, null];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 360,
+        "wires": [
+            [
+                "6017d99f9834ac77"
+            ],
+            [
+                "bf1d9d2031983ae5"
+            ]
+        ]
+    },
+    {
+        "id": "6017d99f9834ac77",
+        "type": "http response",
+        "z": "b17dbb6fdd4b243a",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 940,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "bf1d9d2031983ae5",
+        "type": "mqtt out",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Publish Kontrol",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_config",
+        "x": 950,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "72d5b276959f1d7c",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "OPTIONS /api/kontrol",
+        "url": "/api/kontrol",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 510,
+        "y": 460,
+        "wires": [
+            [
+                "64ac3ea95629fae1"
+            ]
+        ]
+    },
+    {
+        "id": "09f29b71d7a961c6",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "OPTIONS /api/suhu",
+        "url": "/api/suhu",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 500,
+        "y": 500,
+        "wires": [
+            [
+                "64ac3ea95629fae1"
+            ]
+        ]
+    },
+    {
+        "id": "456c5b35c45802c2",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "OPTIONS /api/history",
+        "url": "/api/history",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 510,
+        "y": 540,
+        "wires": [
+            [
+                "64ac3ea95629fae1"
+            ]
+        ]
+    },
+    {
+        "id": "64ac3ea95629fae1",
+        "type": "function",
+        "z": "b17dbb6fdd4b243a",
+        "name": "CORS Headers",
+        "func": "msg.statusCode = 204;\nmsg.payload = \"\";\nmsg.headers = {\n    'Access-Control-Allow-Origin': '*',\n    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',\n    'Access-Control-Allow-Headers': 'Content-Type, Authorization',\n    'Access-Control-Max-Age': '86400'\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 500,
+        "wires": [
+            [
+                "3bcbbdd752bc8c74"
+            ]
+        ]
+    },
+    {
+        "id": "3bcbbdd752bc8c74",
+        "type": "http response",
+        "z": "b17dbb6fdd4b243a",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 950,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "58e884b8231e37e2",
+        "type": "http in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "GET /dashboard",
+        "url": "/dashboard",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 500,
+        "y": 600,
+        "wires": [
+            [
+                "15d584be79aa98aa"
+            ]
+        ]
+    },
+    {
+        "id": "15d584be79aa98aa",
+        "type": "file in",
+        "z": "b17dbb6fdd4b243a",
+        "name": "Baca dashboard.html",
+        "filename": "C:\\node-red-static\\dashboard.html",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 720,
+        "y": 600,
+        "wires": [
+            [
+                "0e78ec7ab122524b"
+            ]
+        ]
+    },
+    {
+        "id": "0e78ec7ab122524b",
+        "type": "http response",
+        "z": "b17dbb6fdd4b243a",
+        "name": "HTML Response",
+        "statusCode": "200",
+        "headers": {
+            "Content-Type": "text/html; charset=utf-8"
+        },
+        "x": 950,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "29cd683351a5f652",
+        "type": "mqtt in",
+        "z": "533fc96958c49c6b",
+        "name": "Subscribe Sensor",
+        "topic": "iot/sensor",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_config",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 2810,
+        "y": 1500,
+        "wires": [
+            [
+                "fe1ad4655ba71e66"
+            ]
+        ]
+    },
+    {
+        "id": "fe1ad4655ba71e66",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Proses Sensor",
+        "func": "var d = msg.payload;\nd.received = new Date().toISOString();\nflow.set('lastSensor', d);\nvar th = flow.get('threshold');\nif (th === undefined || th === null) { th = 30; flow.set('threshold', th); }\n\n// 1) simpan ke SQLite\nvar sql = {params: {$suhu: d.suhu, $kelembaban: d.kelembaban, $ts: d.timestamp, $lamp: d.lamp, $received: d.received}};\n\n// 2) broadcast WebSocket\nvar wsMsgs = [{payload: {type: 'sensor', data: d, threshold: th}}];\n\n// 3) notifikasi saat melewati batas (hanya saat status berubah, anti-spam)\nvar over = d.suhu > th;\nvar was = flow.get('alertActive') || false;\nvar alertMsg = null;\nif (over && !was) {\n    flow.set('alertActive', true);\n    alertMsg = {type: 'alert', level: 'danger', message: 'Suhu ' + d.suhu + '°C melewati batas ' + th + '°C', suhu: d.suhu, batas: th, time: d.received};\n} else if (!over && was) {\n    flow.set('alertActive', false);\n    alertMsg = {type: 'alert', level: 'ok', message: 'Suhu kembali normal: ' + d.suhu + '°C', suhu: d.suhu, batas: th, time: d.received};\n}\nif (alertMsg) wsMsgs.push({payload: alertMsg});\nreturn [sql, wsMsgs, alertMsg ? {topic: 'iot/alert', payload: alertMsg} : null];",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3050,
+        "y": 1500,
+        "wires": [
+            [],
+            [
+                "ee8b5da4874f3491",
+                "28d44eb871c27b5e"
+            ],
+            [
+                "5cd211d60683816e",
+                "ced7aac3b89b8c2b"
+            ]
+        ]
+    },
+    {
+        "id": "2ea0187ee8df82ea",
+        "type": "sqlite",
+        "z": "533fc96958c49c6b",
+        "mydb": "f154fad4688d8e9e",
+        "sqlquery": "prepared",
+        "sql": "INSERT INTO readings (suhu, kelembaban, ts, lamp, received) VALUES ($suhu, $kelembaban, $ts, $lamp, $received);",
+        "name": "Simpan ke SQLite",
+        "x": 3310,
+        "y": 1460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ee8b5da4874f3491",
+        "type": "websocket out",
+        "z": "533fc96958c49c6b",
+        "name": "Broadcast WebSocket",
+        "server": "4943f8ef1f6ef9a6",
+        "client": "",
+        "x": 3320,
+        "y": 1520,
+        "wires": []
+    },
+    {
+        "id": "28d44eb871c27b5e",
+        "type": "debug",
+        "z": "533fc96958c49c6b",
+        "name": "Log Sensor",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 3320,
+        "y": 1560,
+        "wires": []
+    },
+    {
+        "id": "5cd211d60683816e",
+        "type": "mqtt out",
+        "z": "533fc96958c49c6b",
+        "name": "Publish Alert",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_config",
+        "x": 3320,
+        "y": 1600,
+        "wires": []
+    },
+    {
+        "id": "ced7aac3b89b8c2b",
+        "type": "debug",
+        "z": "533fc96958c49c6b",
+        "name": "Log Alert",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 3320,
+        "y": 1640,
+        "wires": []
+    },
+    {
+        "id": "c984afc098cc8e60",
+        "type": "inject",
+        "z": "533fc96958c49c6b",
+        "name": "Init DB",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 2810,
+        "y": 1440,
+        "wires": [
+            [
+                "71431f72798443e0"
+            ]
+        ]
+    },
+    {
+        "id": "71431f72798443e0",
+        "type": "sqlite",
+        "z": "533fc96958c49c6b",
+        "mydb": "f154fad4688d8e9e",
+        "sqlquery": "fixed",
+        "sql": "CREATE TABLE IF NOT EXISTS readings (id INTEGER PRIMARY KEY AUTOINCREMENT, suhu REAL, kelembaban REAL, ts TEXT, lamp TEXT, received TEXT);",
+        "name": "Buat Tabel",
+        "x": 3050,
+        "y": 1440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "213aa331401c25df",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "GET /api/suhu",
+        "url": "/api/suhu",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1740,
+        "wires": [
+            [
+                "c33a3c6567d83a7a"
+            ]
+        ]
+    },
+    {
+        "id": "9205ef85ee2ec33d",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "GET /api/history",
+        "url": "/api/history",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1790,
+        "wires": [
+            [
+                "c33a3c6567d83a7a"
+            ]
+        ]
+    },
+    {
+        "id": "991d94a1775276b3",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "POST /api/kontrol",
+        "url": "/api/kontrol",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1840,
+        "wires": [
+            [
+                "c33a3c6567d83a7a"
+            ]
+        ]
+    },
+    {
+        "id": "6bd9e353ee020ae4",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "PUT /api/threshold",
+        "url": "/api/threshold",
+        "method": "put",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1890,
+        "wires": [
+            [
+                "c33a3c6567d83a7a"
+            ]
+        ]
+    },
+    {
+        "id": "af3cf23bfb9f8ece",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "GET /api/threshold",
+        "url": "/api/threshold",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 1940,
+        "wires": [
+            [
+                "c33a3c6567d83a7a"
+            ]
+        ]
+    },
+    {
+        "id": "c33a3c6567d83a7a",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Auth & Router",
+        "func": "var key = env.get('API_KEY') || 'rahasia123';\nif (msg.req.headers['x-api-key'] !== key) {\n    msg.statusCode = 401;\n    msg.payload = {status: 'error', message: 'API key tidak valid / header X-API-Key tidak ada'};\n    msg.headers = {'Access-Control-Allow-Origin': '*'};\n    return [msg, null, null, null, null, null];\n}\nvar p = msg.req.path, m = msg.req.method;\nif (p === '/api/suhu' && m === 'GET') return [null, msg, null, null, null, null];\nif (p === '/api/history' && m === 'GET') {\n    msg.params = {$limit: Math.min(parseInt(msg.req.query.limit) || 50, 500)};\n    return [null, null, msg, null, null, null];\n}\nif (p === '/api/kontrol' && m === 'POST') return [null, null, null, msg, null, null];\nif (p === '/api/threshold' && m === 'PUT') return [null, null, null, null, msg, null];\nif (p === '/api/threshold' && m === 'GET') return [null, null, null, null, null, msg];\nmsg.statusCode = 404;\nmsg.payload = {status: 'error', message: 'endpoint tidak ditemukan'};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn [msg, null, null, null, null, null];",
+        "outputs": 6,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3050,
+        "y": 1840,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ],
+            [
+                "26af1db116149708"
+            ],
+            [
+                "8b58d16ba2765aa7"
+            ],
+            [
+                "338c389a8102d599"
+            ],
+            [
+                "87f2a8cfb1aeccfc"
+            ],
+            [
+                "7ef177d4def9ea89"
+            ]
+        ]
+    },
+    {
+        "id": "26af1db116149708",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Build Response Suhu",
+        "func": "var data = flow.get('lastSensor') || {suhu: null, kelembaban: null, timestamp: null};\nvar th = flow.get('threshold'); if (th === undefined) th = 30;\nmsg.payload = {status: 'success', data: data, batas: th, server_time: new Date().toISOString()};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3310,
+        "y": 1740,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ]
+        ]
+    },
+    {
+        "id": "8b58d16ba2765aa7",
+        "type": "sqlite",
+        "z": "533fc96958c49c6b",
+        "mydb": "f154fad4688d8e9e",
+        "sqlquery": "prepared",
+        "sql": "SELECT suhu, kelembaban, ts AS timestamp, lamp, received FROM readings ORDER BY id DESC LIMIT $limit;",
+        "name": "Ambil History",
+        "x": 3310,
+        "y": 1800,
+        "wires": [
+            [
+                "6fee3588a8030510"
+            ]
+        ]
+    },
+    {
+        "id": "6fee3588a8030510",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Build Response History",
+        "func": "var rows = (msg.payload || []).reverse();\nmsg.payload = {status: 'success', count: rows.length, data: rows};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3560,
+        "y": 1800,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ]
+        ]
+    },
+    {
+        "id": "338c389a8102d599",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Validasi & Publish",
+        "func": "var body = msg.payload;\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nif (!body || !body.device || !body.action) {\n    msg.statusCode = 400;\n    msg.payload = {status: 'error', message: 'device dan action wajib diisi'};\n    return [msg, null];\n}\nmsg.statusCode = 200;\nmsg.payload = {status: 'success', message: 'Perintah terkirim', sent: body};\nreturn [msg, {payload: body, topic: 'iot/kontrol'}];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3310,
+        "y": 1860,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ],
+            [
+                "110fba6a227f4c12"
+            ]
+        ]
+    },
+    {
+        "id": "110fba6a227f4c12",
+        "type": "mqtt out",
+        "z": "533fc96958c49c6b",
+        "name": "Publish Kontrol",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_config",
+        "x": 3550,
+        "y": 1880,
+        "wires": []
+    },
+    {
+        "id": "87f2a8cfb1aeccfc",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Set Threshold",
+        "func": "var b = msg.payload || {};\nvar v = Number(b.batas);\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nif (b.batas === undefined || b.batas === null || b.batas === '' || !isFinite(v) || v < 0 || v > 100) {\n    msg.statusCode = 400;\n    msg.payload = {status: 'error', message: 'batas harus angka antara 0 dan 100'};\n    return [msg, null];\n}\nflow.set('threshold', v);\nvar last = flow.get('lastSensor');\nflow.set('alertActive', !!(last && last.suhu > v));\nmsg.statusCode = 200;\nmsg.payload = {status: 'success', message: 'Batas suhu diperbarui', batas: v};\nreturn [msg, {payload: {type: 'threshold', batas: v}}];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3310,
+        "y": 1940,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ],
+            [
+                "ee8b5da4874f3491"
+            ]
+        ]
+    },
+    {
+        "id": "7ef177d4def9ea89",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "Get Threshold",
+        "func": "var v = flow.get('threshold'); if (v === undefined) v = 30;\nmsg.payload = {status: 'success', batas: v};\nmsg.headers = {'Access-Control-Allow-Origin': '*'};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3310,
+        "y": 2000,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ]
+        ]
+    },
+    {
+        "id": "2e97b6a0e833f2bc",
+        "type": "http response",
+        "z": "533fc96958c49c6b",
+        "name": "HTTP Response",
+        "statusCode": "",
+        "headers": {},
+        "x": 3570,
+        "y": 1940,
+        "wires": []
+    },
+    {
+        "id": "6abe02f33081e557",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "OPTIONS /api/kontrol",
+        "url": "/api/kontrol",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 2100,
+        "wires": [
+            [
+                "e1d3202394eea26d"
+            ]
+        ]
+    },
+    {
+        "id": "22adebf6591ba888",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "OPTIONS /api/suhu",
+        "url": "/api/suhu",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 2140,
+        "wires": [
+            [
+                "e1d3202394eea26d"
+            ]
+        ]
+    },
+    {
+        "id": "4c93e86124997a8e",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "OPTIONS /api/history",
+        "url": "/api/history",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 2180,
+        "wires": [
+            [
+                "e1d3202394eea26d"
+            ]
+        ]
+    },
+    {
+        "id": "ae8fb01bc8a39b26",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "OPTIONS /api/threshold",
+        "url": "/api/threshold",
+        "method": "options",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 2220,
+        "wires": [
+            [
+                "e1d3202394eea26d"
+            ]
+        ]
+    },
+    {
+        "id": "e1d3202394eea26d",
+        "type": "function",
+        "z": "533fc96958c49c6b",
+        "name": "CORS Headers",
+        "func": "msg.statusCode = 204;\nmsg.payload = \"\";\nmsg.headers = {\n    'Access-Control-Allow-Origin': '*',\n    'Access-Control-Allow-Methods': 'GET, POST, PUT, OPTIONS',\n    'Access-Control-Allow-Headers': 'Content-Type, X-API-Key',\n    'Access-Control-Max-Age': '86400'\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 3050,
+        "y": 2160,
+        "wires": [
+            [
+                "2e97b6a0e833f2bc"
+            ]
+        ]
+    },
+    {
+        "id": "c14f49961e26531f",
+        "type": "http in",
+        "z": "533fc96958c49c6b",
+        "name": "GET /dashboard",
+        "url": "/dashboard",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 2820,
+        "y": 2300,
+        "wires": [
+            [
+                "2eb01e705fb7c83b"
+            ]
+        ]
+    },
+    {
+        "id": "2eb01e705fb7c83b",
+        "type": "file in",
+        "z": "533fc96958c49c6b",
+        "name": "Baca dashboard.html",
+        "filename": "C:\\node-red-static\\dashboard.html",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 3050,
+        "y": 2300,
+        "wires": [
+            [
+                "e4131fa79bc21600"
+            ]
+        ]
+    },
+    {
+        "id": "e4131fa79bc21600",
+        "type": "http response",
+        "z": "533fc96958c49c6b",
+        "name": "HTML Response",
+        "statusCode": "200",
+        "headers": {
+            "Content-Type": "text/html; charset=utf-8"
+        },
+        "x": 3310,
+        "y": 2300,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_suhu",
+        "type": "mqtt in",
+        "z": "tab_iot",
+        "name": "Suhu dari Python",
+        "topic": "iot/kelas/sensor/suhu",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "inputs": 0,
+        "x": 180,
+        "y": 100,
+        "wires": [
+            [
+                "fn_parse_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "fn_parse_suhu",
+        "type": "function",
+        "z": "tab_iot",
+        "name": "Parse Float",
+        "func": "msg.payload = parseFloat(msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "ui_gauge_suhu"
+            ]
+        ]
+    },
+    {
+        "id": "ui_gauge_suhu",
+        "type": "ui_gauge",
+        "z": "tab_iot",
+        "name": "Suhu",
+        "group": "grp_monitoring",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "gtype": "gage",
+        "title": "Suhu (°C)",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 620,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "ui_switch_led",
+        "type": "ui_switch",
+        "z": "tab_iot",
+        "name": "Kontrol LED",
+        "label": "LED",
+        "tooltip": "Klik untuk ON/OFF",
+        "group": "grp_kontrol",
+        "order": 1,
+        "width": "6",
+        "height": "2",
+        "passthru": false,
+        "decouple": "false",
+        "topic": "iot/kelas/aktuator/led",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "x": 180,
+        "y": 200,
+        "wires": [
+            [
+                "mqtt_out_led"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_led",
+        "type": "mqtt out",
+        "z": "tab_iot",
+        "name": "Perintah LED",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "broker": "mqtt_broker_local",
+        "x": 420,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_status",
+        "type": "mqtt in",
+        "z": "tab_iot",
+        "name": "Status LED (feedback)",
+        "topic": "iot/kelas/status/led",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "inputs": 0,
+        "x": 200,
+        "y": 300,
+        "wires": [
+            [
+                "ui_text_status"
+            ]
+        ]
+    },
+    {
+        "id": "ui_text_status",
+        "type": "ui_text",
+        "z": "tab_iot",
+        "group": "grp_kontrol",
+        "order": 2,
+        "width": "6",
+        "height": "2",
+        "name": "Status LED",
+        "label": "Status LED",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 430,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "tugas241_mqtt_in",
+        "type": "mqtt in",
+        "z": "tugas241_tab",
+        "name": "Monitoring Suhu",
+        "topic": "iot/2410010312/sensor/suhu",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "tugas241_broker",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 100,
+        "wires": [
+            [
+                "tugas241_parse"
+            ]
+        ]
+    },
+    {
+        "id": "tugas241_parse",
+        "type": "function",
+        "z": "tugas241_tab",
+        "name": "Parse Suhu",
+        "func": "msg.payload = parseFloat(msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 100,
+        "wires": [
+            [
+                "tugas241_gauge"
+            ]
+        ]
+    },
+    {
+        "id": "tugas241_gauge",
+        "type": "ui_gauge",
+        "z": "tugas241_tab",
+        "name": "Gauge Suhu",
+        "group": "tugas241_monitoring",
+        "order": 1,
+        "width": "6",
+        "height": "4",
+        "gtype": "gage",
+        "title": "Suhu (°C)",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 590,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "tugas241_switch",
+        "type": "ui_switch",
+        "z": "tugas241_tab",
+        "name": "Kontrol Relay",
+        "label": "Relay GPIO 26",
+        "tooltip": "Kontrol ON/OFF Relay",
+        "group": "tugas241_kontrol",
+        "order": 1,
+        "width": "6",
+        "height": "2",
+        "passthru": false,
+        "decouple": "false",
+        "topic": "iot/2410010312/aktuator/relay",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "tugas241_mqtt_relay"
+            ]
+        ]
+    },
+    {
+        "id": "tugas241_mqtt_relay",
+        "type": "mqtt out",
+        "z": "tugas241_tab",
+        "name": "Perintah Relay",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "tugas241_broker",
+        "x": 420,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "tugas241_slider",
+        "type": "ui_slider",
+        "z": "tugas241_tab",
+        "name": "Kontrol PWM",
+        "label": "Kecerahan LED GPIO 2",
+        "tooltip": "Atur kecerahan LED",
+        "group": "tugas241_kontrol",
+        "order": 2,
+        "width": "6",
+        "height": "2",
+        "passthru": true,
+        "outs": "end",
+        "topic": "iot/2410010312/aktuator/pwm",
+        "min": 0,
+        "max": 255,
+        "step": 1,
+        "className": "",
+        "x": 170,
+        "y": 320,
+        "wires": [
+            [
+                "tugas241_mqtt_pwm"
+            ]
+        ]
+    },
+    {
+        "id": "tugas241_mqtt_pwm",
+        "type": "mqtt out",
+        "z": "tugas241_tab",
+        "name": "Perintah PWM",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "broker": "tugas241_broker",
+        "x": 420,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "dd94ec955a22285a",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-sqlite": "2.0.1",
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
